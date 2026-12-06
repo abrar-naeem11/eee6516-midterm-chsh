@@ -1,0 +1,6 @@
+# EEE 6516 course environment (Python 3.12)
+qiskit==2.5.2
+qiskit-aer==0.17.2
+numpy==2.5.3
+matplotlib==3.11.2
+pylatexenc==2.11   # needed by Qiskit to draw circuits with matplotlib
